@@ -56,21 +56,22 @@ body {
 
 .logo {
     display: flex;
-    align-items: center;
-    gap: 0.5rem;
+    align-items: baseline;
     text-decoration: none;
-    color: var(--color-dark-blue);
+    font-size: 1.75rem;
+}
+
+.logo-ng {
+    color: #1a4a7a;
     font-weight: 700;
-    font-size: 1.5rem;
+    letter-spacing: -0.02em;
 }
 
-.logo-icon {
-    width: 24px;
-    height: 24px;
-}
-
-.logo-text {
-    color: var(--color-dark-blue);
+.logo-packet {
+    color: #2196f3;
+    font-weight: 400;
+    font-size: 0.85em;
+    margin-left: 0.05em;
 }
 
 .nav {
@@ -256,6 +257,29 @@ body {
     opacity: 0.9;
 }
 
+.hero-phone {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--color-white);
+    text-decoration: none;
+    font-size: 1.75rem;
+    font-weight: 600;
+    padding: 1rem 2rem;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    transition: var(--transition);
+}
+
+.hero-phone:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.hero-phone .phone-icon {
+    flex-shrink: 0;
+}
+
 /* Features Section */
 .features {
     background-color: var(--color-white);
@@ -326,16 +350,23 @@ body {
 
 .footer-logo {
     display: flex;
-    align-items: center;
+    align-items: baseline;
     justify-content: center;
-    gap: 0.5rem;
     margin-bottom: 1.5rem;
+    font-size: 1.75rem;
 }
 
-.footer-logo .logo-text {
+.footer-logo .logo-ng {
     color: var(--color-white);
     font-weight: 700;
-    font-size: 1.5rem;
+    letter-spacing: -0.02em;
+}
+
+.footer-logo .logo-packet {
+    color: #64b5f6;
+    font-weight: 400;
+    font-size: 0.85em;
+    margin-left: 0.05em;
 }
 
 .footer-nav {
@@ -600,6 +631,11 @@ body {
     .btn-cta {
         padding: 0.875rem 1.5rem;
         font-size: 1rem;
+    }
+
+    .hero-phone {
+        font-size: 1.25rem;
+        padding: 0.875rem 1.5rem;
     }
 
     .logo-text {
